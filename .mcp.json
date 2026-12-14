@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seedtosequel": {
+      "type": "http",
+      "url": "https://api.seedtosequel.com/mcp"
+    }
+  }
+}

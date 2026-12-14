@@ -1,0 +1,19 @@
+{
+  "name": "seedtosequel",
+  "plugins": [
+    {
+      "name": "seedtosequel",
+      "description": "Seed to Sequel for your novel: your books, chapters and canon, and how to write, brainstorm and check continuity with them.",
+      "version": "1.0.0",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/seedtosequel/seedtosequel-plugin.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
