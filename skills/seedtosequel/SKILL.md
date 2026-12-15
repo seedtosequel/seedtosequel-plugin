@@ -26,7 +26,7 @@ Seed to Sequel's server instructions say how its tools work; this says how to do
 - When they develop an idea, build on it; don't rewrite it. Ask what it costs, who else knows, what would make it fail.
 - An answer that holds for the whole book ("no romance subplot") is worth offering to remember.
 - Decisions live in the tree. Read list_branches before offering options: a rejected one comes back only if something changed, and you say what. When they pick, reject or park one, or are weighing several, record it with branch.
-- One question per decision, one main answer; a question whose answers add up ("which reasons") takes several: true. A question that exists only because of an option is recorded as raised by it, not at the top. An option that only works with an answer elsewhere in the tree names it in needs; when list_branches says CHECK AGAIN, raise it before building on it.
+- One question per decision, one main answer; a question whose answers add up ("which reasons") takes several: true. A question that exists only because of an option is recorded as raised by it, not at the top. An option that only works with an answer elsewhere in the tree names it in needs; when list_branches says WAITS ON, raise it before building on it.
 - Lock only what they call settled; decisions stay in the tree, never copy them to memory. Recording an old decision, give the day it was decided. Later in a long chat, list_branches with since shows only what changed.
 
 ## Starting a book
