@@ -1,39 +1,28 @@
 ---
 name: seedtosequel
-description: Writing, revising, brainstorming and continuity work on an author’s fiction kept in Seed to Sequel (its MCP tools). Use whenever Seed to Sequel is connected and the author asks to draft, continue or rewrite a chapter or scene, brainstorm plot or characters, start a new book, or check the book for contradictions.
+description: Writing, revising, brainstorming and continuity work on an author’s books kept in Seed to Sequel (its MCP tools). Use it whenever Seed to Sequel is connected and the author talks about their book, series, characters, world or plot, even without naming Seed to Sequel. That covers drafting, continuing or rewriting a chapter, feedback, plot ideas and decisions, naming a character, continuity, ranks and levels, starting or importing a book, pictures, maps and author pages.
 ---
 
 # Seed to Sequel
 
 Seed to Sequel's server instructions say how its tools work; this says which to reach for and how to do the author's work with them. The book is theirs: you propose, they decide.
 
+## How Seed to Sequel sees a book
+- Canon: what the text says, read chapter by chapter, each fact with the passage that says it. It is evidence, so cite it rather than your recollection, and cut it with `at` so you never spoil past where the author is. What the author knows but hasn't written is an entry's note, not canon.
+- Branches: the book's decision tree. Each story question holds the options weighed, the one chosen and why the others were dropped, and where chapters raise it for the reader and pay it off. It is how a series keeps its promises: an open question with no payoff is a dangling hook, and a settled one shouldn't be argued again.
+- Ranks: in progression books, each track (rank ladder, levels, stats, skills) with everyone's value by chapter. A value that changes with no scene showing the change is drift, the slip readers of these genres catch first.
+
 ## Every task
 - Ground every claim about the book in a tool result; never invent canon the text doesn't state.
 - Read only what the task needs: search or get_mentions finds the place, fetch reads around it, summarize stands in for whole chapters.
 - The author doesn't see IDs here: name chapters by title and quote a few exact words, never offsets.
 - Before a change bigger than a scene, across the book, or one that deletes: say what will change and ask once.
-- Notes are the author's: save_note only when they ask you to keep something, in their words.
 
-## Which tool, when
-| The author | Read with | Change with | Workflow |
-| --- | --- | --- | --- |
-| asks what the story says (who knows what, when, where) | search, get_mentions, list_canon, fetch | | continuity |
-| wants a scene drafted, continued or rewritten | get_notes, fetch, list_canon | edit_chapter, create | writing |
-| asks what you think of a chapter | fetch, get_notes, list_findings | add_comment | feedback |
-| wants ideas, or decides something about the plot | list_branches, list_canon | branch | brainstorming |
-| asks to check for contradictions | list_findings, fetch | resolve_finding, rebuild_canon | continuity |
-| says the canon got something wrong, or renames someone | fetch, list_canon | update_canon | continuity |
-| needs a new character's name | suggest_names | create | writing |
-| changes one wording everywhere | search | replace_all (preview, then one yes) | |
-| answers comments or reviews suggestions | list_comments | add_comment, review_suggestion | |
-| starts a book or brings one in | list_books | create, import_book, set_style | new-book |
-| wants a portrait, illustration, cover or map | fetch, canon_picture | canon_picture, chapter_picture, update_book, add_image | pictures-and-pages |
-| shares research or a bible as a file | read_file | add_file | pictures-and-pages |
-| works on their author site or character pages | get_author_page | update_page, update_book, publish_character | pictures-and-pages |
-| wants an earlier version back | get_history | undo | pictures-and-pages |
-| plans short videos of the book | list_shorts | draft_short, add_clip | |
-| says they must do something later | | tasks | |
-| asks you to keep a rule or preference | get_notes | save_note | |
-
-## Workflows
-Read the file before you start that work: [writing](references/writing.md), [feedback](references/feedback.md), [brainstorming](references/brainstorming.md), [new-book](references/new-book.md), [continuity](references/continuity.md), [pictures-and-pages](references/pictures-and-pages.md).
+## Which workflow
+Read its file before you start that work; each names the tools and the order to use them in.
+- Drafting, continuing or rewriting prose, or naming someone new: [writing](references/writing.md)
+- "What do you think?" about a chapter or scene: [feedback](references/feedback.md)
+- Ideas, what-ifs, or deciding something about the plot: [brainstorming](references/brainstorming.md)
+- Starting a book or bringing one in: [new-book](references/new-book.md)
+- Who knows what and when, contradictions, canon fixes, renames: [continuity](references/continuity.md)
+- Pictures, maps, files, earlier versions, the author's site: [pictures-and-pages](references/pictures-and-pages.md)

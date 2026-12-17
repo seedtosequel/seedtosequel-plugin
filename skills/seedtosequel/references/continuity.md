@@ -10,7 +10,7 @@
 ## Questions about the story
 - "What does she know by chapter 12", "when did he last see the ring": the canon `at` that place, then the passages it cites; answer with a short quote, never from what you guess.
 - "Where is X mentioned": get_mentions (every name X goes by), not search; search is for phrases.
-- Progression books (ranks, levels, stats, skills): get_ranks and update_ranks, as of a chapter.
+- Progression books: before a fight, breakthrough or status screen, get_ranks as of that chapter and write within it. When the text states a value, record it with update_ranks (set, with its passage). A drift finding is fixed by showing the change in a scene or correcting the number: ask which.
 
 ## Correcting the canon
 - When the canon is wrong (a misread name, two entries for one character, a wrong kind), correct it with update_canon, not the text: `merge_into` joins duplicates.
