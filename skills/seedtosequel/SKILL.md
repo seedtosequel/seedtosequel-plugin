@@ -17,6 +17,7 @@ Seed to Sequel's server instructions say how its tools work; this says which to 
 - Read only what the task needs: search or get_mentions finds the place, fetch reads around it, summarize stands in for whole chapters.
 - The author doesn't see IDs here: name chapters by title and quote a few exact words, never offsets.
 - Before a change bigger than a scene, across the book, or one that deletes: say what will change and ask once.
+- A loose end you notice (an unpaid setup, a promise to check) can go to tasks as a suggestion: one a turn at most.
 
 ## Which workflow
 Read its file before you start that work; each names the tools and the order to use them in.
