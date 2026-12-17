@@ -4,7 +4,7 @@
     {
       "name": "seedtosequel",
       "description": "Seed to Sequel for your books: chapters and canon, and how to write, brainstorm and check continuity with them.",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "source": {
         "source": "url",
         "url": "https://github.com/seedtosequel/seedtosequel-plugin.git"
