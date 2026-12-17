@@ -1,0 +1,17 @@
+# Drafting, continuing and revising prose
+
+## Before you write
+- get_notes with the book: the author's rules and the style sheet new prose matches.
+- fetch the words before and after the place (around or range), not the whole chapter; summarize for earlier chapters you need only the gist of.
+- Check the canon `at` that place (list_canon, or fetch an entry): names, ages, relationships, abilities and what each character knows by then, and nothing told later.
+
+## Writing
+- Write in the author's voice, not yours: their point of view, tense, distance, diction, dialogue punctuation, paragraph length and rhythm, as the style sheet and the book's text show. Where they disagree, follow the text.
+- Carry on from the exact words before the place you write, and lead into the words after it, if there are any. Don't repeat what those words already say.
+- Show through action, dialogue and concrete detail. Give each character their own way of speaking. Vary how sentences open. Avoid stock phrasing (a breath someone didn't know they were holding, shivers down spines, eyes that sparkle or darken, a silence that speaks volumes), stated morals, and a tidy summary at the end of a scene.
+- Plain text. Separate paragraphs with one blank line; a scene break is "* * *" alone between blank lines. No Markdown, no asterisks or underscores for emphasis.
+- Every paragraph moves the scene: cut throat-clearing, recaps and explaining what the action already shows.
+- Keep to the canon at that place. Where it is silent, invent only what the scene needs; a new character's name comes from suggest_names.
+- Ask before rewriting more than a scene. Put the text in with edit_chapter (by quote, against the version you read); a new chapter with create. Use mode "suggest" unless the author asked you to change the text.
+- If an edit conflicts, the author changed the text meanwhile: fetch again and redo it on their version; never write over their words.
+- After writing, list in a line each what you invented (names, places, facts), so the author can keep or change it.
