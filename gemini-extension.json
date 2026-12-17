@@ -1,7 +1,7 @@
 {
   "name": "seedtosequel",
-  "version": "1.0.12",
-  "description": "Seed to Sequel for your novel: your books, chapters and canon, and how to write, brainstorm and check continuity with them.",
+  "version": "1.0.13",
+  "description": "Seed to Sequel for your books: chapters and canon, and how to write, brainstorm and check continuity with them.",
   "mcpServers": {
     "seedtosequel": {
       "httpUrl": "https://api.seedtosequel.com/mcp"

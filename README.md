@@ -1,9 +1,9 @@
 # Seed to Sequel plugin
 
-[Seed to Sequel](https://seedtosequel.com) keeps a novel's chapters and its canon (characters, places, facts by chapter, each with receipts back to the text) in sync. This plugin connects your AI assistant to your Seed to Sequel books and teaches it how to work with them: find where something was said, draft or revise a scene in your book's voice, brainstorm from your own canon and record the decisions, start a new book step by step, and settle continuity findings. It asks before big rewrites, and every change it makes is a revision you can undo.
+[Seed to Sequel](https://seedtosequel.com) keeps a book's chapters and its canon (characters, places, facts by chapter, each with receipts back to the text) in sync. This plugin connects your AI assistant to your Seed to Sequel books and teaches it how to work with them: find where something was said, draft or revise a scene in your book's voice, brainstorm from your own canon and record the decisions, start a new book step by step, and settle continuity findings. It asks before big rewrites, and every change it makes is a revision you can undo.
 
 ## What it contains and what it sends
-- **The Seed to Sequel connector**, a remote MCP server at `https://api.seedtosequel.com/mcp`. You sign in with your Seed to Sequel account (OAuth); the assistant reads and changes only the books in that account. Seed to Sequel receives only what the assistant passes to its tools (what to look up, the text it writes), not your conversation, and handles it as its [privacy policy](https://seedtosequel.com/privacy) says.
+- **The Seed to Sequel connector**, a remote MCP server at `https://api.seedtosequel.com/mcp`. You sign in with your Seed to Sequel account (OAuth); the assistant reads and changes only the books in that account. Seed to Sequel receives only what the assistant passes to its tools (what to look up, the text it writes), not your conversation, and handles it as its [privacy policy](https://seedtosequel.com/privacy) says: your books are read only by models in Seed to Sequel's own Cloudflare account, never sent to an AI company and never used to train a model.
 - **The Seed to Sequel skill** (`skills/seedtosequel`): instructions only, with a reference file per workflow. It runs no code and fetches nothing else.
 
 ## Install
