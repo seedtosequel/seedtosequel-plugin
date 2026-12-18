@@ -25,7 +25,7 @@ Your assistant writes its own answers. These tools hand part of the work to anot
 ## Install
 | App | Install |
 | --- | --- |
-| Claude (web, desktop) | Customize → Plugins → Add → Add marketplace → `seedtosequel/seedtosequel-plugin`, then install Seed to Sequel |
+| Claude (web, desktop) | Open [Seed to Sequel in the directory](https://claude.ai/directory/seedtosequel) and add it. Or Customize → Plugins → Add → Add marketplace → `seedtosequel/seedtosequel-plugin`, then install Seed to Sequel |
 | Claude Code | `/plugin marketplace add seedtosequel/seedtosequel-plugin`, then `/plugin install seedtosequel@seedtosequel` |
 | Codex, ChatGPT desktop | `codex plugin marketplace add seedtosequel/seedtosequel-plugin`, then install Seed to Sequel from Plugins |
 | VS Code | [Install](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3Dseedtosequel%252Fseedtosequel-plugin%26plugin%3Dseedtosequel), or Chat: Install Plugin from Source → `https://github.com/seedtosequel/seedtosequel-plugin` |
