@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "seedtosequel",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "description": "Story bible for your novel or series, kept in sync with every chapter: continuity, characters, worldbuilding. Drafts in your book's style, imports manuscripts. For fiction writers, authors, LitRPG.",
   "author": {
     "name": "Seed to Sequel",
