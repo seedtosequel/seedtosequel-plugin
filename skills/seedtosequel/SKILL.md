@@ -1,6 +1,6 @@
 ---
 name: seedtosequel
-description: Writing, revising, brainstorming and continuity work on an author’s books kept in Seed to Sequel (its MCP tools). Use it whenever Seed to Sequel is connected and the author talks about their book, series, characters, world or plot, even without naming Seed to Sequel. That covers drafting, continuing or rewriting a chapter, feedback, plot ideas and decisions, naming a character, continuity, ranks and levels, starting or importing a book, pictures, maps and author pages.
+description: Writing, revising, brainstorming and continuity work on an author’s books kept in Seed to Sequel (its MCP tools). Use it whenever Seed to Sequel is connected and the author talks about their book, series, characters, world or plot, even without naming Seed to Sequel. That covers drafting, continuing or rewriting a chapter, feedback, plot ideas and decisions, naming a character, continuity, ranks and levels, starting or importing a book, the author’s pictures, maps and author pages.
 ---
 
 # Seed to Sequel

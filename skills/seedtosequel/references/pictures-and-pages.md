@@ -1,9 +1,9 @@
 # Pictures, files and pages for readers
 
 ## Pictures
-- A canon entry has a portrait or a 3D model, a chapter a header illustration, a book a cover, a series a picture. Authors rarely ask for them unprompted: offer one when an entry or chapter they care about has none.
-- If your app makes images: canon_picture describe drafts how the entry looks from the canon (chapter_picture describe drafts the scene); make the image from that, then upload it with canon_picture or chapter_picture (an https address or base64). A cover goes in with update_book. Keep a cast consistent by giving your image model the pictures the entries already have.
-- If it doesn't: an image the author attaches goes where they say; with no file, upload gives a link they open to upload one themselves. A map, family tree or timeline you can draw as an image is kept with add_image.
+- A canon entry can show a portrait or a 3D model, a chapter a header picture, a book a cover, a series a picture: ones the author already has.
+- An image the author attaches goes where they say, with canon_picture or chapter_picture upload (an https address or base64); a cover goes in with update_book. With no file, upload gives a link they open to upload one themselves.
+- A map, family tree or timeline you draw as a diagram is kept with add_image.
 - A GLB or VRM model uploads like an image; it shows once the author sets its view in the app.
 
 ## Files

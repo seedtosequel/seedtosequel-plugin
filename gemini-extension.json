@@ -1,7 +1,7 @@
 {
   "name": "seedtosequel",
-  "version": "1.0.17",
-  "description": "Seed to Sequel for your books: chapters and canon, and how to write, brainstorm and check continuity with them.",
+  "version": "1.0.21",
+  "description": "Story bible for your novel or series, kept in sync with every chapter: continuity, characters, worldbuilding. Drafts in your book's style, imports manuscripts. For fiction writers, authors, LitRPG.",
   "mcpServers": {
     "seedtosequel": {
       "httpUrl": "https://api.seedtosequel.com/mcp"
