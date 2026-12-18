@@ -4,7 +4,7 @@
     {
       "name": "seedtosequel",
       "description": "Story bible for your novel or series, kept in sync with every chapter: continuity, characters, worldbuilding. Drafts in your book's style, imports manuscripts. For fiction writers, authors, LitRPG.",
-      "version": "1.0.21",
+      "version": "1.0.22",
       "source": {
         "source": "url",
         "url": "https://github.com/seedtosequel/seedtosequel-plugin.git"
