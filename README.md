@@ -11,7 +11,7 @@ Beyond reading your books and writing the drafts and suggestions you ask for:
 - **Change access:** `update_page` and `update_book` (their `public` setting) and `publish_character` decide whether your pages and character pages are public. No tool shares a book, invites anyone, or changes who can read or edit your books.
 
 ## What it contains and what it sends
-- **The Seed to Sequel connector**, a remote MCP server at `https://api.seedtosequel.com/mcp`. You sign in with your Seed to Sequel account (OAuth); the assistant reads and changes only the books in that account. Seed to Sequel receives only what the assistant passes to its tools (what to look up, the text it writes), not your conversation, and handles it as its [privacy policy](https://seedtosequel.com/privacy) says: your books are read only by Seed to Sequel's own model and by open-weight models that Cloudflare runs for Seed to Sequel on Workers AI, under terms that bar training on your text and keep it only while it is processed; they are never sent to the companies that made the models, and never used to train a model.
+- **The Seed to Sequel connector**, a remote MCP server at `https://api.seedtosequel.com/mcp`. You sign in with your Seed to Sequel account (OAuth); the assistant reads and changes only the books in that account. Seed to Sequel receives only what the assistant passes to its tools (what to look up, the text it writes), not your conversation, and handles it as its [privacy policy](https://seedtosequel.com/privacy/) says: your books are read only by Seed to Sequel's own model and by open-weight models that Cloudflare runs for Seed to Sequel on Workers AI, under terms that bar training on your text and keep it only while it is processed; they are never sent to the companies that made the models, and never used to train a model.
 - **The Seed to Sequel skill** (`skills/seedtosequel`): instructions only, with a reference file per workflow. It runs no code and fetches nothing else.
 
 ## Answers another AI model writes
@@ -41,4 +41,4 @@ Setup per app, what each permission allows, every tool and what your assistant s
 ## Support
 Write to [authors@seedtosequel.com](mailto:authors@seedtosequel.com). If the assistant can't reach your books, remove the connector, add it again and sign in.
 
-[Privacy](https://seedtosequel.com/privacy) · [Terms](https://seedtosequel.com/terms) · MIT licence. Generated from Seed to Sequel's own repo: changes made here are overwritten.
+[Privacy](https://seedtosequel.com/privacy/) · [Terms](https://seedtosequel.com/terms/) · MIT licence. Generated from Seed to Sequel's own repo: changes made here are overwritten.

@@ -1,7 +1,7 @@
 {
   "name": "seedtosequel",
   "description": "Story bible for your novel or series, kept in sync with every chapter: continuity, characters, worldbuilding. Drafts in your book's style, imports manuscripts. For fiction writers, authors, LitRPG.",
-  "version": "1.0.26",
+  "version": "1.0.27",
   "author": {
     "name": "Seed to Sequel",
     "url": "https://seedtosequel.com"
@@ -12,7 +12,7 @@
   "repository": "https://github.com/seedtosequel/seedtosequel-plugin",
   "documentationUrl": "https://github.com/seedtosequel/seedtosequel-plugin#readme",
   "supportUrl": "https://github.com/seedtosequel/seedtosequel-plugin#support",
-  "privacyPolicyUrl": "https://seedtosequel.com/privacy",
-  "termsOfServiceUrl": "https://seedtosequel.com/terms",
+  "privacyPolicyUrl": "https://seedtosequel.com/privacy/",
+  "termsOfServiceUrl": "https://seedtosequel.com/terms/",
   "icon": ".claude-plugin/icon.png"
 }
