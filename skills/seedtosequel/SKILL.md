@@ -1,6 +1,6 @@
 ---
 name: seedtosequel
-description: Writing, revising, brainstorming and continuity work on an author’s books kept in Seed to Sequel (its MCP tools). Use it whenever Seed to Sequel is connected and the author talks about their book, series, characters, world or plot, even without naming Seed to Sequel. That covers drafting, continuing or rewriting a chapter, feedback, plot ideas and decisions, naming a character, continuity, ranks and levels, starting or importing a book, the author’s pictures, maps and author pages.
+description: Writing, revising, brainstorming and continuity work on an author’s books kept in Seed to Sequel (its MCP tools). Use it whenever Seed to Sequel is connected and the author talks about their book, series, characters, world or plot, even without naming Seed to Sequel. That covers drafting, continuing or rewriting a chapter, feedback, plot ideas and decisions, naming a character, continuity, LitRPG and progression systems (levels, stats, ranks, status windows), starting or importing a book, the author’s pictures, maps and author pages.
 ---
 
 # Seed to Sequel
@@ -26,4 +26,5 @@ Read its file before you start that work; each names the tools and the order to 
 - Ideas, what-ifs, or deciding something about the plot: [brainstorming](references/brainstorming.md)
 - Starting a book or bringing one in: [new-book](references/new-book.md)
 - Who knows what and when, contradictions, canon fixes, renames: [continuity](references/continuity.md)
+- Levels, stats, ranks or a status window, in a chapter or a system you build (read it beside writing or brainstorming): [litrpg](references/litrpg.md)
 - Pictures, maps, files, earlier versions, the author's site: [pictures-and-pages](references/pictures-and-pages.md)
