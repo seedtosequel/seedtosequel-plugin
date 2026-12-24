@@ -1,6 +1,6 @@
 # Seed to Sequel plugin
 
-[Seed to Sequel](https://seedtosequel.com) is a writing studio for novels, series and web serials. It reads your chapters and keeps a story bible (a series bible across books) in sync with them: characters, places and facts, each tied to the chapter and paragraph that says it. This plugin connects your AI assistant to your Seed to Sequel books and teaches it to work with them: find where something was said, check a chapter for continuity errors against earlier ones, draft or revise a scene in your book's style, suggest character names that fit the book, brainstorm from your own canon and record the decisions, track ranks and stats in progression books, and import a manuscript. Every change to your text is a revision you can undo. It needs a free Seed to Sequel account.
+[Seed to Sequel](https://seedtosequel.com/?s=k7) is a writing studio for novels, series and web serials. It reads your chapters and keeps a story bible (a series bible across books) in sync with them: characters, places and facts, each tied to the chapter and paragraph that says it. This plugin connects your AI assistant to your Seed to Sequel books and teaches it to work with them: find where something was said, check a chapter for continuity errors against earlier ones, draft or revise a scene in your book's style, suggest character names that fit the book, brainstorm from your own canon and record the decisions, track ranks and stats in progression books, and import a manuscript. Every change to your text is a revision you can undo. It needs a free Seed to Sequel account.
 
 ## What the server's tools can do in your name: send, publish, delete, pay, change access
 Beyond reading your books and writing the drafts and suggestions you ask for:
@@ -36,7 +36,7 @@ Your assistant writes its own answers. These tools hand part of the work to anot
 
 Then sign in to Seed to Sequel when your app asks, and try: "What does my main character know about the stolen letter by the end of chapter 12?", "Check chapter 14 for contradictions with earlier chapters." or "Draft the next scene of chapter 9 in my book's style."
 
-Setup per app, what each permission allows, every tool and what your assistant sends: [https://seedtosequel.com/connect/](https://seedtosequel.com/connect/).
+Setup per app, what each permission allows, every tool and what your assistant sends: [https://seedtosequel.com/connect/](https://seedtosequel.com/connect/?s=k7).
 
 ## Support
 Write to [authors@seedtosequel.com](mailto:authors@seedtosequel.com). If the assistant can't reach your books, remove the connector, add it again and sign in.
