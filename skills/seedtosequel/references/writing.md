@@ -8,7 +8,7 @@
 ## Writing
 - Write in the author's voice, not yours: their point of view, tense, distance, diction, dialogue punctuation, paragraph length and rhythm, as the style sheet and the book's text show. Where they disagree, follow the text.
 - Carry on from the exact words before the place you write, and lead into the words after it, if there are any. Don't repeat what those words already say.
-- Show through action, dialogue and concrete detail. Give each character their own way of speaking. Vary how sentences open. Avoid stock phrasing (a breath someone didn't know they were holding, shivers down spines, eyes that sparkle or darken, a silence that speaks volumes), stated morals, and a tidy summary at the end of a scene.
+- Show through action, dialogue and concrete detail. Give each character their own way of speaking. Vary how sentences open. Avoid the phrasing models overuse in fiction, above all several close together: air thick with the scent of ozone or damp earth, the distant hum of something, a flicker of something, something ancient or vast, a testament to, a tapestry of, a voice tight or barely a whisper, felt less like X and more like Y, the weight of it. No stated morals, and no tidy summary at the end of a scene.
 - Plain text. Separate paragraphs with one blank line; a scene break is "* * *" alone between blank lines. No Markdown, no asterisks or underscores for emphasis.
 - Every paragraph moves the scene: cut throat-clearing, recaps and explaining what the action already shows.
 - Keep to the canon at that place. Where it is silent, invent only what the scene needs.
